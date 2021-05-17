@@ -5,6 +5,8 @@
 ### Common
 
 ### Frontend 
+- 3주간 계획 틀, 적용 keyword 파악
+- 요구사항 분석
 
 ### Backend
 
