@@ -2,12 +2,13 @@
 
 ## Issue Convention
 
-`[FE|BE] {요구사항 제목 or 구현할 기능의 제목}`
+`[FE|BE|iOS] {요구사항 제목 or 구현할 기능의 제목}`
 
 ### Examples
 - Frontend Issue : `[FE] Main UI 구현`
 - Backend Issue : `[BE] Spring Data JDBC를 통한 데이터베이스 연동`
-- Common Issue : `[FE,BE] 공통 내용`
+- iOS Issue : `[iOS] Main UI 구현`
+- Common Issue : `[FE,BE,iOS] 공통 내용`
 
 ## Branch Convention
 
