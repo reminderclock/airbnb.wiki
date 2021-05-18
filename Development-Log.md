@@ -19,10 +19,14 @@
 ## 2021-05-18 (화)
 
 ### Common
+- API 설계
 
 ### Frontend 
 
 ### Backend
+- [x] API Document 작성 및 Postman을 통하여 발행
+- [x] Postman을 사용한 Mock Server 생성
+- [ ] 프로젝트 초기화 및 환경설정
 
 ### iOS
 
