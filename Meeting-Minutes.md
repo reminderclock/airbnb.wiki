@@ -16,6 +16,7 @@
 ---
 
 
+
 ## References
 - https://www.wildapricot.com/blog/how-to-write-meeting-minutes
 - https://corporatefinanceinstitute.com/resources/knowledge/other/meeting-minutes/
