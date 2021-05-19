@@ -44,6 +44,8 @@
 ### Backend
 
 ### iOS
+- MainView 구성 완료
+- CollectionView 추가하여 scrollDirection만 변경하면 완료
 
 ---
 
