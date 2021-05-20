@@ -58,6 +58,8 @@
 ### Backend
 
 ### iOS
+- CellView 중복그리기 버그 수정
+- HeaderView 중복그리기 버그 수정
 
 ---
 
