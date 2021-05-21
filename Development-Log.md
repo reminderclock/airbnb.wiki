@@ -72,5 +72,7 @@
 ### Backend
 
 ### iOS
+- CollectionView 추가
+- Main화면 구성완료
 
 ---
